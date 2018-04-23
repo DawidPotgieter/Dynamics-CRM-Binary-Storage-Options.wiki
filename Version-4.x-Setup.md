@@ -2,7 +2,7 @@
 
 * Download v4.1 package and install the solution into CRM.  Make sure you allow the plugin steps to be activated as well.
 * Open the plugin registration tool to edit plugin steps
-* Open each step, and make sure you have both the "Unsecure" and "Secure" configurations set.  The "Unsecure" xml will already be there, you just need to change the values. You do need to create the "Secure" xml, fill in your storage account details and add it to each step (+**_there's example xml in the solution, with comments on what to set_**+) :
+* Open each step, and make sure you have both the "Unsecure" and "Secure" configurations set.  The "Unsecure" xml will already be there, you just need to change the values. You do need to create the "Secure" xml, fill in your storage account details and add it to each step (**_there's example xml in the solution, with comments on what to set_**) :
 ### UnsecureConfiguration :
 
 ```xml
