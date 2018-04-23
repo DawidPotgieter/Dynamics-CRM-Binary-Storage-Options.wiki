@@ -1,7 +1,7 @@
 Here are some common questions and their answers
 
 * Q : I'm getting a 'kerberos' or some other kind of authentication error when trying to run the migration tool
-* A : Upgrade the nuget packages to the latest version.  It's intentionally left to build against an older version of the SDK to work with older CRM versions as well.
+* A : Upgrade the nuget packages to the latest version.  It's intentionally left as is to build against an older version of the SDK to work with older CRM versions as well.
 
 ***
 
