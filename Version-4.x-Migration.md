@@ -1,6 +1,6 @@
 # Version 4.x Migration
 
-* Install and configure the plugin solution in CRM ([v4.x Setup](Version 4.x Setup)).
+* Install and configure the plugin solution in CRM ([[v4.1 Setup|Version 4.x Setup]]).
 * You can let the migration tool handle disabling/enabling the correct plugin steps (Automatically Enable/Disable BinaryStorageOptions plugin checkbox) **OR** manual :
 ## Open the Plugin Registration tool in the CRM SDK and disable all BinaryStorageOption steps.
 ### If you have any other plugins on Retrieve, RetrieveMultiple, Create, Update of annotation or activitymimeattachment, it is totally recommended to disable those as well.  The CRM sandbox service just falls over if you don't after a while.
