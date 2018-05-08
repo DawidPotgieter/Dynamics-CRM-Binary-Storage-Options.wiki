@@ -33,5 +33,5 @@ If your CRM is on-prem, I'd suggest doing migration on-prem too, as the CRM part
 
 ***
 
-* Q : How can I get a different user to connect to CRM
-* A : Just use "Run As" on the migration tool.  It will then use those credentials to connect to CRM
+* Q : How can I get a different user to connect to CRM when migrating?
+* A : Just use "Run As" on the migration tool.  It will then use those credentials to connect to CRM. You can also in the code just create a new networkcredential and pass it instead of defaultcredentials to the proxy.
