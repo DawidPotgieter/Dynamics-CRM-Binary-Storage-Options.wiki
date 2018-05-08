@@ -1,5 +1,12 @@
 Here are some common questions and their answers
 
+* Q : Does anyone have this running?
+* A : We do. It works great.  But in addition, some feedback from others:  
+https://github.com/DawidPotgieter/Dynamics-CRM-Binary-Storage-Options/issues/5  
+https://github.com/DawidPotgieter/Dynamics-CRM-Binary-Storage-Options/issues/10
+
+***
+
 * Q : I'm getting a 'kerberos' or some other kind of authentication error when trying to run the migration tool
 * A : Upgrade the nuget packages to the latest version.  It's intentionally left as is to build against an older version of the SDK to work with older CRM versions as well.
 
