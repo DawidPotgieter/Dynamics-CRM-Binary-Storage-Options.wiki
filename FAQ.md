@@ -24,3 +24,14 @@ https://github.com/DawidPotgieter/Dynamics-CRM-Binary-Storage-Options/issues/10
 
 * Q : What about FetchXML queries?
 * A : You will not be able to retrieve the binary part of these records via FetchXML queries, as plugins don't run when these are executed.  However, if you use the "LoadProperty" method of the OrganizationProxy, you will get the record and it's binary data back.
+
+***
+
+* Q : We have a lot of data to migrate. Can it go faster?
+* A : If you are using dynamics online, a VM in your Azure account is the way to go.  Since data first needs to be pulled down from the source CRM, then uploaded to blob storage, make sure this is run at the closest point to your CRM instance to maximize speed.  
+If your CRM is on-prem, I'd suggest doing migration on-prem too, as the CRM part is the slow part here.
+
+***
+
+* Q : How can I get a different user to connect to CRM
+* A : Just use "Run As" on the migration tool.  It will then use those credentials to connect to CRM
