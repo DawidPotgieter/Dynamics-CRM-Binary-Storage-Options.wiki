@@ -21,9 +21,9 @@
 ### Notes
 * The v4.1 migration tool MOVES attachments, but only copies annotation binaries externally, unless you select the "Move Annotations External" option.  If you want to keep the annotation filesizes of annotations when migrating externally, do not use the "Move Annotations External" option, but you have to run the following script on your CRM sql database afterwards :
 ```sql
-UPDATE [CRM_MSCRM](CRM_MSCRM).[dbo](dbo).[AnnotationBase](AnnotationBase)
-SET [DocumentBody](DocumentBody) = 'IA=='
-WHERE [IsDocument](IsDocument) = 1
+UPDATE [CRM_MSCRM].[dbo](dbo).[AnnotationBase]
+SET [DocumentBody] = 'IA=='
+WHERE [IsDocument] = 1
 ```
 
 Or if the transaction logs get full when doing the update, you can try this pattern :
@@ -34,7 +34,7 @@ DECLARE @id UNIQUEIDENTIFIER
 DECLARE @count INT
 
 DECLARE c CURSOR  
-FOR SELECT [AnnotationId](AnnotationId) FROM [AnnotationBase](AnnotationBase) WHERE [IsDocument](IsDocument) = 1
+FOR SELECT [AnnotationId] FROM [AnnotationBase] WHERE [IsDocument] = 1
 
 OPEN c
 FETCH NEXT FROM c
@@ -44,9 +44,9 @@ SET @count = 0;
 
 WHILE @@FETCH_STATUS = 0
 BEGIN
-	UPDATE [CRM_MSCRM](CRM_MSCRM).[dbo](dbo).[AnnotationBase](AnnotationBase)
-	SET [DocumentBody](DocumentBody) = 'IA=='
-	WHERE [AnnotationId](AnnotationId) = @id
+	UPDATE [CRM_MSCRM].[dbo].[AnnotationBase]
+	SET [DocumentBody] = 'IA=='
+	WHERE [AnnotationId] = @id
 
 	PRINT @count
 	SET @count = @count + 1
