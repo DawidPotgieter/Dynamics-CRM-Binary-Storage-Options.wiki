@@ -6,6 +6,8 @@
 ### If you have any other plugins on Retrieve, RetrieveMultiple, Create, Update of annotation or activitymimeattachment, it is totally recommended to disable those as well.  The CRM sandbox service just falls over if you don't after a while.
 ### **Remember to re-enable these steps or the plugin won't work**
 
+**_!!! If you are running the source code version, you should probably update the CRM SDK to latest version, as that's required for Dynamics online. !!!_**
+
 * Provide the server name and credentials (for AD, it uses the account that you run the migration tool as)
 * Click "Connect".  This will check your connection with CRM and retrieve the BinaryStorageOptions configuration from CRM.
 * Provide your azure storage account name and the account key.  If you've set AES256 encryption, you also need to provide the same encryption key and salt values. (This will now be read from the settings and you don't have to provide it)
