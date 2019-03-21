@@ -46,3 +46,8 @@ You can also in the code just create a new networkcredential and pass it instead
 
 * Q : What is the 5Mb filesize limit thing?
 * A : See [[Caveats|Caveats]] page and also https://github.com/DawidPotgieter/Dynamics-CRM-Binary-Storage-Options/issues/12.  I actually don't know whether it's been fixed in newer CRM versions, so best to test yours.  Would be awesome if you could let us know if you do...
+
+***
+
+* Q : Will this work with 'Relevance Search'?
+* A : No.  See https://github.com/DawidPotgieter/Dynamics-CRM-Binary-Storage-Options/issues/11, there probably isn't a way to get the two working together.
