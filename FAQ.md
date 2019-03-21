@@ -36,3 +36,8 @@ If your CRM is on-prem, I'd suggest doing migration on-prem too, as the CRM part
 * Q : How can I get a different user to connect to CRM when migrating?
 * A : Just use "Run As" on the migration tool.  It will then use those credentials to connect to CRM.  
 You can also in the code just create a new networkcredential and pass it instead of defaultcredentials to the proxy.
+
+***
+
+* Q : I have a problem with email templates and the attachments not being found
+* A : https://github.com/DawidPotgieter/Dynamics-CRM-Binary-Storage-Options/issues/17.  The fix in there is only on the V5 branch at the moment (which I haven't released yet), if you're having this issue, please look at the solution in that source.
