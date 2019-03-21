@@ -41,3 +41,8 @@ You can also in the code just create a new networkcredential and pass it instead
 
 * Q : I have a problem with email templates and the attachments not being found
 * A : https://github.com/DawidPotgieter/Dynamics-CRM-Binary-Storage-Options/issues/17.  The fix in there is only on the V5 branch at the moment (which I haven't released yet), if you're having this issue, please look at the solution in that source.
+
+***
+
+* Q : What is the 5Mb filesize limit thing?
+* A : See [[Caveats|Caveats]] page and also https://github.com/DawidPotgieter/Dynamics-CRM-Binary-Storage-Options/issues/12.  I actually don't know whether it's been fixed in newer CRM versions, so best to test yours.  Would be awesome if you could let us know if you do...
