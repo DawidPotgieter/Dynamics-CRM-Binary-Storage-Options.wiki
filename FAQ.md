@@ -51,3 +51,8 @@ You can also in the code just create a new networkcredential and pass it instead
 
 * Q : Will this work with 'Relevance Search'?
 * A : No.  See https://github.com/DawidPotgieter/Dynamics-CRM-Binary-Storage-Options/issues/11, there probably isn't a way to get the two working together.
+
+***
+
+* Q : How does 'security' work on documents/attachments that are using this plugin?
+* A : See https://github.com/DawidPotgieter/Dynamics-CRM-Binary-Storage-Options/issues/20. It basically says that security is handled at the CRM level as you have it configured (since the metadata record is still in CRM, it's only the binary portion that is external).
